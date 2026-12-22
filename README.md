@@ -54,3 +54,7 @@ cd docs
 jekyll serve --baseurl /geo-whitepaper
 # open http://127.0.0.1:4000/geo-whitepaper/
 ```
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
